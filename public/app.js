@@ -26,7 +26,43 @@ const pictures={
   "d4": "./photos/d4.jpg",
   "d5": "./photos/d5.jpg",
   "f0": "./photos/f0.jpg",
-  "f2": "./photos/f2.jpg"
+  "f2": "./photos/f2.jpg",
+  "zmx1": "./photos/zmx1.jpg",
+  "zpa1": "./photos/zpa1.jpg",
+  "zcf1": "./photos/zcf1.jpg",
+  "zas0": "./photos/zas0.jpg",
+  "zdr0": "./photos/zdr0.jpg",
+  "zgr1": "./photos/zgr1.jpg",
+  "zpa2": "./photos/zpa2.jpg",
+  "zpa3": "./photos/zpa3.jpg",
+  "zpa0": "./photos/zpa0.jpg",
+  "zpa4": "./photos/zpa4.jpg",
+  "zpa5": "./photos/zpa5.jpg",
+  "zpa6": "./photos/zpa6.jpg",
+  "zmx0": "./photos/zmx0.jpg",
+  "zmx2": "./photos/zmx2.jpg",
+  "zmx4": "./photos/zmx4.jpg",
+  "zmx5": "./photos/zmx5.jpg",
+  "zmx6": "./photos/zmx6.jpg",
+  "zcf0": "./photos/zcf0.jpg",
+  "zcf3": "./photos/zcf3.jpg",
+  "zcf4": "./photos/zcf4.jpg",
+  "zcf5": "./photos/zcf5.jpg",
+  "zcf6": "./photos/zcf6.jpg",
+  "zcf7": "./photos/zcf7.jpg",
+  "zdr2": "./photos/zdr2.jpg",
+  "zdr3": "./photos/zdr3.jpg",
+  "zdr4": "./photos/zdr4.jpg",
+  "zdr6": "./photos/zdr6.jpg",
+  "zdr7": "./photos/zdr7.jpg",
+  "zgr2": "./photos/zgr2.jpg",
+  "zgr3": "./photos/zgr3.jpg",
+  "zgr4": "./photos/zgr4.jpg",
+  "zgr7": "./photos/zgr7.jpg",
+  "zas1": "./photos/zas1.jpg",
+  "zas2": "./photos/zas2.jpg",
+  "zas4": "./photos/zas4.jpg",
+  "zgr0": "./photos/zgr0.jpg"
 }
 const sources={
   "b0": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=800&q=85",
@@ -55,11 +91,47 @@ const sources={
   "d4": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800&q=85",
   "d5": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&q=85",
   "f0": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=800&q=85",
-  "f2": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?w=800&q=85"
+  "f2": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?w=800&q=85",
+  "zmx1": "https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=720&q=80&fit=crop&fm=jpg",
+  "zpa1": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=720&q=80&fit=crop&fm=jpg",
+  "zcf1": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?w=720&q=80&fit=crop&fm=jpg",
+  "zas0": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=720&q=80&fit=crop&fm=jpg",
+  "zdr0": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=720&q=80&fit=crop&fm=jpg",
+  "zgr1": "https://images.unsplash.com/photo-1544025162-d76694265947?w=720&q=80&fit=crop&fm=jpg",
+  "zpa2": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=720&q=80&fit=crop&fm=jpg",
+  "zpa3": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?w=720&q=80&fit=crop&fm=jpg",
+  "zpa0": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=720&q=80&fit=crop&fm=jpg",
+  "zpa4": "https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=720&q=80&fit=crop&fm=jpg",
+  "zpa5": "https://images.unsplash.com/photo-1516100882582-96c3a05fe590?w=720&q=80&fit=crop&fm=jpg",
+  "zpa6": "https://images.unsplash.com/photo-1563379926898-05f4575a45d8?w=720&q=80&fit=crop&fm=jpg",
+  "zmx0": "https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=720&q=80&fit=crop&fm=jpg",
+  "zmx2": "https://images.unsplash.com/photo-1566740933430-b5e70b06d2d5?w=720&q=80&fit=crop&fm=jpg",
+  "zmx4": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=720&q=80&fit=crop&fm=jpg",
+  "zmx5": "https://images.unsplash.com/photo-1599974579688-8dbdd335c77f?w=720&q=80&fit=crop&fm=jpg",
+  "zmx6": "https://images.unsplash.com/photo-1626700051175-6818013e1d4f?w=720&q=80&fit=crop&fm=jpg",
+  "zcf0": "https://images.unsplash.com/photo-1494597564530-871f2b93ac55?w=720&q=80&fit=crop&fm=jpg",
+  "zcf3": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=720&q=80&fit=crop&fm=jpg",
+  "zcf4": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=720&q=80&fit=crop&fm=jpg",
+  "zcf5": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=720&q=80&fit=crop&fm=jpg",
+  "zcf6": "https://images.unsplash.com/photo-1444418776041-9c7e33cc5a9c?w=720&q=80&fit=crop&fm=jpg",
+  "zcf7": "https://images.unsplash.com/photo-1541167760496-1628856ab772?w=720&q=80&fit=crop&fm=jpg",
+  "zdr2": "https://images.unsplash.com/photo-1553530666-ba11a7da3888?w=720&q=80&fit=crop&fm=jpg",
+  "zdr3": "https://images.unsplash.com/photo-1556881286-fc6915169721?w=720&q=80&fit=crop&fm=jpg",
+  "zdr4": "https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=720&q=80&fit=crop&fm=jpg",
+  "zdr6": "https://images.unsplash.com/photo-1546173159-315724a31696?w=720&q=80&fit=crop&fm=jpg",
+  "zdr7": "https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=720&q=80&fit=crop&fm=jpg",
+  "zgr2": "https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=720&q=80&fit=crop&fm=jpg",
+  "zgr3": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?w=720&q=80&fit=crop&fm=jpg",
+  "zgr4": "https://images.unsplash.com/photo-1547592180-85f173990554?w=720&q=80&fit=crop&fm=jpg",
+  "zgr7": "https://images.unsplash.com/photo-1562967914-608f82629710?w=720&q=80&fit=crop&fm=jpg",
+  "zas1": "https://images.unsplash.com/photo-1569058242253-92a9c755a0ec?w=720&q=80&fit=crop&fm=jpg",
+  "zas2": "https://images.unsplash.com/photo-1552611052-33e04de081de?w=720&q=80&fit=crop&fm=jpg",
+  "zas4": "https://images.unsplash.com/photo-1563245372-f21724e3856d?w=720&q=80&fit=crop&fm=jpg",
+  "zgr0": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=720&q=80&fit=crop&fm=jpg"
 }
 
 const $ = id => document.getElementById(id)
-const cats = ['Lanches','Pizza','Japonesa','Saudável','Doces']
+const cats = ['Lanches','Pizza','Japonesa','Saudável','Doces','Massas','Mexicana','Café','Bebidas','Grelhados','Oriental']
 const shops = [
     ['Brasa Burger',0,'4,9',20,499,'b6'],
     ['Forno Italiano',1,'4,8',25,0,'p5'],
@@ -68,7 +140,13 @@ const shops = [
     ['Doce Nuvem',4,'4,9',20,399,'d3'],
     ['Smash Club',0,'4,8',15,0,'b10'],
     ['Donut House',4,'4,7',20,499,'d5'],
-    ['Maki San',2,'4,8',25,0,'s3']
+    ['Maki San',2,'4,8',25,0,'s3'],
+    ["Bella Massa",5,"4,9",25,0,"zpa1"],
+    ["Casa do Taco",6,"4,8",20,399,"zmx1"],
+    ["Manhã Café",7,"4,9",15,299,"zcf1"],
+    ["Fruta Fresca",8,"4,8",15,0,"zdr2"],
+    ["Na Brasa",9,"4,9",30,599,"zgr1"],
+    ["Vapor & Wok",10,"4,8",25,499,"zas0"]
 ].map(([name,cat,stars,time,fee,cover],id)=>({id,name,cat,stars,time,fee,cover}))
 const menu = [
     [0,'Brasa Bacon',2990,'b3','Hambúrguer bovino, cheddar derretido, bacon crocante e molho da casa no pão com gergelim.'],
@@ -94,7 +172,43 @@ const menu = [
     [6,'Mini Cupcakes',1790,'d3','Quatro bolinhos de baunilha com cobertura cremosa.'],
     [6,'Brownie Duplo',1490,'d4','Dois quadrados de brownie com chocolate meio amargo.'],
     [7,'Seleção de Nigiri',4290,'s3','Oito bolinhos de arroz japonês com coberturas variadas de peixes e frutos do mar.'],
-    [7,'Hosomaki',1990,'s5','Oito enrolados finos de nori, arroz e pepino.']
+    [7,'Hosomaki',1990,'s5','Oito enrolados finos de nori, arroz e pepino.'],
+    [9,"Trio de Tacos",2890,"zmx1","Três tortilhas de milho com carne, tomate, cebola, coentro e limão."],
+    [8,"Fettuccine",3490,"zpa1","Massa fresca na manteiga com tiras de carne, cogumelos e salsinha."],
+    [10,"Panquecas",2190,"zcf1","Pilha de panquecas americanas com banana, mirtilos e mel."],
+    [13,"Lámen da Casa",3590,"zas0","Caldo aromático, macarrão, ovo marinado, cenoura, cebolinha e gergelim."],
+    [11,"Laranja Natural",990,"zdr0","Suco de laranjas frescas, espremido na hora. Copo de 400 ml."],
+    [12,"Costela BBQ",5490,"zgr1","Costela assada lentamente com molho barbecue, batatas e salada."],
+    [8,"Penne ao Sugo",2590,"zpa2","Penne al dente com molho de tomate artesanal e parmesão ralado."],
+    [8,"Lasanha",3290,"zpa3","Camadas de massa, ragu de carne e muçarela gratinada. Porção individual."],
+    [8,"Gravata ao Pesto",2690,"zpa0","Farfalle com pesto de manjericão, tomates e folhas frescas."],
+    [8,"Penne Cremoso",2990,"zpa4","Penne ao molho branco com ervas e tomate em cubos."],
+    [8,"Espaguete",2990,"zpa5","Espaguete com molho de tomate assado e azeite de manjericão."],
+    [8,"Massa do Mar",4390,"zpa6","Espaguete salteado com camarões, tomate-cereja e ervas frescas."],
+    [9,"Taco da Casa",1990,"zmx0","Tortilhas macias com carne grelhada, cebola roxa, ervas e pico de gallo."],
+    [9,"Burrito Veggie",2490,"zmx2","Tortilha de trigo com feijão preto, alface, tomate fresco e salsa."],
+    [9,"Nachos Supreme",2990,"zmx4","Chips crocantes com molho de queijo, carne temperada, tomate e creme azedo."],
+    [9,"Tacos Verdes",2790,"zmx5","Carne na chapa, cebola, coentro, molho verde e limão. Três unidades."],
+    [9,"Burrito de Carne",2890,"zmx6","Tortilha recheada com arroz, feijão, queijo, carne e folhas frescas."],
+    [10,"Bowl de Frutas",1990,"zcf0","Iogurte batido com frutas, banana, framboesa, mirtilos e granola."],
+    [10,"Croissant",1090,"zcf3","Croissant francês amanteigado de massa folhada, assado no dia."],
+    [10,"Café Completo",2590,"zcf4","Pão tostado, ovo, salsicha dourada, tomate grelhado e folhas verdes."],
+    [10,"French Toast",2390,"zcf5","Fatias de brioche douradas com banana, mirtilos e açúcar de confeiteiro."],
+    [10,"Cappuccino",1190,"zcf6","Espresso, leite vaporizado e uma camada de espuma. Xícara de 180 ml."],
+    [10,"Café Latte",1290,"zcf7","Dose de espresso com leite cremoso e espuma fina. Copo de 250 ml."],
+    [11,"Frutas Vermelhas",1690,"zdr2","Smoothie gelado de morango, amora e mirtilo com hortelã. 400 ml."],
+    [11,"Limonada",1090,"zdr3","Limonada refrescante com gelo, rodelas de limão e hortelã. 400 ml."],
+    [11,"Abacaxi Gelado",1090,"zdr4","Abacaxi batido com água e gelo. Copo de 400 ml."],
+    [11,"Manga e Limão",1290,"zdr6","Suco tropical de manga com um toque cítrico de limão. 400 ml."],
+    [11,"Shake de Manga",1490,"zdr7","Vitamina gelada de manga madura com leite e iogurte. 400 ml."],
+    [12,"Bisteca Tropical",3790,"zgr2","Bisteca suína com abacaxi grelhado, legumes e folhas."],
+    [12,"Peixe na Grelha",4190,"zgr3","Filé de peixe grelhado com cenoura, legumes e limão."],
+    [12,"Legumes e Grãos",2790,"zgr4","Bowl de legumes grelhados com grãos, folhas e vinagrete."],
+    [12,"Frango Crocante",2890,"zgr7","Tiras de frango empanadas com molho da casa e folhas. 300 g."],
+    [13,"Frango Karaage",2590,"zas1","Pedaços de frango marinados com gengibre, alho e shoyu. Porção de 250 g."],
+    [13,"Lámen de Kani",3190,"zas2","Macarrão em caldo de missô com kani, cogumelos, alga e ovo."],
+    [13,"Guioza no Vapor",2290,"zas4","Seis pastéis orientais cozidos no vapor, com carne suína, legumes e cebolinha."],
+    [13,"Curry Indiano",3690,"zgr0","Seleção de curries com legumes, lentilhas e pão indiano."]
 ].map(([shop,name,price,photo,desc],id)=>({id,shop:shops[shop],name,price,photo,desc}))
 
 const art = {
@@ -136,6 +250,7 @@ function enter(id){
 function leave(){
     try{sessionStorage.removeItem(sessionKey)}catch{}
     key=''
+    clearTimeout(statusTimer)
     data=emptyAccount()
     pending=draft=null
     stack=[]
@@ -303,8 +418,8 @@ function shopList(list){
 }
 function home(){
     const address=btn('address',`${icon('pin')}<span class="grow"><small>Entregar em</small><span class="row"><b>${safe(data.address)}</b>${icon('chevron-down')}</span></span>`,'address row')
-    const chips=cats.map((c,i)=>btn('category '+i,`<span style="--tint:${['#ffeddc','#fff2d9','#ffe8e4','#e5f5df','#ffe6ef'][i]}">${cut(['b9','p4','s0','h1','d5'][i])}</span>${c}`,'cat')).join('')
-    return `<header>${address}${jumpSearch()}${bag()}</header>${searchbar()}<div id="promos">${banner()}</div><div class="cats">${chips}</div>${heading('Mais pedidos','all')}${grid(menu.slice(0,2))}${heading('Lojas por perto','tab shops','Ver todas')}${shopList(shops.slice(0,4))}${heading('Para você')}${grid(menu.slice(2,8))}`
+    const chips=cats.slice(0,5).map((c,i)=>btn('category '+i,`<span style="--tint:${['#ffeddc','#fff2d9','#ffe8e4','#e5f5df','#ffe6ef'][i]}">${cut(['b9','p4','s0','h1','d5'][i])}</span>${c}`,'cat')).join('')
+    return `<header>${address}${jumpSearch()}${bag()}</header>${searchbar()}<div id="currentOrder"></div><div id="promos">${banner()}</div><div class="cats">${chips}${btn('categories','<span>'+icon('layout-grid')+'</span>Mais','cat more-cats')}</div>${heading('Mais pedidos','all')}${grid(menu.slice(0,2))}${heading('Novidades','categories','Categorias')}${grid(menu.slice(24,28))}${heading('Lojas por perto','tab shops','Ver todas')}${shopList([shops[8],shops[9],shops[10],shops[13]])}${heading('Para você')}${grid([menu[2],menu[3],menu[28],menu[29],menu[4],menu[5]])}`
 }
 
 
@@ -383,7 +498,7 @@ function mountView(keep){
     nav.style.setProperty('--position',tabs.findIndex(([id])=>id===tab))
     applyScroll()
     watchList()
-    if(!keep&&last!==view.page)animateNode(main,[{opacity:.55,translate:'0 7rem'},{opacity:1,translate:'0 0'}],230)
+    if(!keep&&last!==view.page)animateNode(main,[{opacity:.55},{opacity:1}],210)
 }
 function backToSearch(){
     if(view.page==='home')updateQuery('')
@@ -424,7 +539,7 @@ main.addEventListener('keydown',event=>{
     selectOffer((slide+(event.key==='ArrowLeft'?2:1))%3)
 })
 function quickControls(p){
-    const units=data.cart.find(line=>line.id===p.id&&!line.note)?.qty||0
+    const units=data.cart.find(line=>line.id===p.id&&!line.note&&!line.extras)?.qty||0
     const plus=circle('add '+p.id,'plus','Adicionar '+p.name,'add')
     if(!units)return plus
     return `<div class="quick">${circle('remove '+p.id,'minus','Retirar uma unidade de '+p.name,'remove')}<span>${units}</span>${plus}</div>`
@@ -498,14 +613,7 @@ sheet.addEventListener('pointercancel',releasePull)
 
 
 
-function orders(){
-    return title('Pedidos')+(data.orders.length?data.orders.map((o,i)=>`<section class="panel gap">
-    <div class="between"><h3>Pedido #${o.id}</h3><small class="${o.pay==='Pix'?'discount':''}">${o.pay==='Pix'?'Pix simulado · Pago':'Simulação'}</small></div>
-    <small>${safe(o.date)} · ${safe(o.pay)}</small>
-    <div>${o.lines.map(l=>`<p>${l.qty} × ${menu[l.id].name}</p>${l.note?`<small class="wrap">${safe(l.note)}</small>`:''}`).join('')}</div>
-    <small class="wrap">${safe(o.address)}</small>
-    <div class="between"><strong>${money(o.total)}</strong>${link('repeat '+i,'Pedir de novo')}</div></section>`).join(''):empty('receipt-text','Nenhum pedido ainda','Seus pedidos simulados vão aparecer aqui.'))
-}
+function orders(){return orderHistory()}
 function profile(){
     const setting=(act,g,t)=>btn(act,`${icon(g)}<span>${t}</span>${icon('chevron-right')}`,'setting')
     return title('Perfil')+`<div class="account"><div class="round">${icon('user-round')}</div><h2 class="wrap">${safe(data.name)}</h2>${btn('name','Editar nome','link')}</div>`+
@@ -514,12 +622,14 @@ function profile(){
 }
 function render(keep=false){
     const y=keep?main.scrollTop:view.y||0
-    const pages={home,shops:browse,search:browse,store:storePage,orders,profile,
+    const pages={home,track:trackPage,shops:browse,search:browse,store:storePage,orders,profile,
         favorites:()=>title('Favoritos')+(data.favorites.length?grid(data.favorites.map(id=>menu[id])):empty('heart','Salve seus pratos favoritos','Toque no coração de um prato para encontrá-lo aqui.'))}
+    main.getAnimations().forEach(a=>a.cancel())
     main.innerHTML=pages[view.page]()
     main.scrollTop=y
     nav.innerHTML=tabs.map(([t,n,i])=>`<button data-do="tab ${t}" ${tab===t?'aria-current="page"':''}>${icon(t===tab&&t==='home'?'start':i)}${n}</button>`).join('')
     mountView(keep)
+    refreshDelivery(true)
 }
 let previousFocus
 function openModal(type,heading,content,retain=false){
@@ -527,7 +637,7 @@ function openModal(type,heading,content,retain=false){
     if(!modal)previousFocus=document.activeElement
     const scroll=retain?sheet.scrollTop:0
     modal=type
-    $('base').inert=true
+    main.inert=nav.inert=true
     $('layer').hidden=false
     sheet.innerHTML=`<div class="between sheethead"><h2 id="dialog-title">${heading}</h2>${circle('close','x','Fechar')}</div>${content}`
     sheet.scrollTop=scroll
@@ -536,10 +646,10 @@ function openModal(type,heading,content,retain=false){
 }
 function closeModal(){
     endPull()
-    stopPix()
+    stopPayment()
     modal=''
     $('layer').hidden=true
-    $('base').inert=false
+    main.inert=nav.inert=false
     sheet.innerHTML=''
     if(previousFocus?.isConnected)previousFocus.focus({preventScroll:true})
 }
@@ -567,21 +677,21 @@ function circleButton(index,qty){
 }
 function details(id){
     const p=menu[id]
-    pending={id,qty:1}
+    pending={id,qty:1,extras:0}
     openModal('detail',p.name,`<div class="gap">
     <img alt="${p.name}" class="detail" src="${pictures[p.photo]}">
     <div class="between">${link('store '+p.shop.id,p.shop.name)}${rating(p.shop)}</div>
     <p>${p.desc}</p><small>${p.shop.time}–${p.shop.time+10} min · ${feeText(p.shop)}</small>
-    <label class="field">Observações<textarea id="note" rows="2" maxlength="140" placeholder="Alguma preferência?"></textarea></label>
+    ${extraPanel(p)}<label class="field">Observações<textarea id="note" rows="2" maxlength="140" placeholder="Alguma preferência?"></textarea></label>
     <div class="row" id="detailActions">${detailActions()}</div></div>`)
 }
 function detailActions(){
-    return stepper(pending.qty)+btn('confirmAdd','Adicionar · '+money(menu[pending.id].price*pending.qty),'primary grow')
+    return stepper(pending.qty)+btn('confirmAdd','Adicionar · '+money(priceOf(pending)),'primary grow')
 }
 function addLines(items){
     const cart=data.cart.map(l=>({...l}))
     for(const item of items){
-        const line=cart.find(l=>l.id===item.id&&l.note===item.note)
+        const line=cart.find(l=>l.id===item.id&&l.note===item.note&&(l.extras||0)===(item.extras||0))
         if(line){
             if(line.qty+item.qty>99){flash('Limite de 99 unidades por item.');return false}
             line.qty+=item.qty
@@ -594,7 +704,7 @@ function addLines(items){
     return true
 }
 function summary(){
-    const subtotal=data.cart.reduce((a,l)=>a+menu[l.id].price*l.qty,0)
+    const subtotal=data.cart.reduce((a,l)=>a+priceOf(l),0)
     const groups=[...new Set(data.cart.map(l=>menu[l.id].shop))]
     const fees=groups.reduce((a,s)=>a+s.fee,0)
     const off=data.orders.length?0:Math.round(subtotal*.5)
@@ -603,7 +713,7 @@ function summary(){
     ${off?`<div class="between discount">Primeiro pedido (50%)<span>− ${money(off)}</span></div>`:''}
     ${groups.map(s=>`<div class="between">Entrega · ${s.name}<span>${s.fee?money(s.fee):'Grátis'}</span></div>`).join('')}
     <strong class="between">Total<span>${money(total)}</span></strong></div>`
-    return {groups,totals,total}
+    return {groups,totals,total,subtotal,fees,off}
 }
 function cartPage(keep=false){
     if(!count()){openModal('cart','Carrinho',empty('bag','Seu carrinho está vazio','Escolha um prato e toque em + para adicionar.','close','Continuar escolhendo'));return}
@@ -612,78 +722,83 @@ function cartPage(keep=false){
         data.cart.map((l,i)=>{
             const p=menu[l.id]
             if(p.shop!==s)return ''
-            return `<div class="line">${photo(p.photo)}<div class="grow"><b>${p.name}</b><small>${money(p.price*l.qty)}</small><small class="wrap">${safe(l.note)}</small></div>${stepper(l.qty,i)}</div>`
+            return `<div class="line">${photo(p.photo)}<div class="grow"><b>${p.name}</b><small>${money(priceOf(l))}</small><small class="wrap">${notesOf(l)}</small></div>${stepper(l.qty,i)}</div>`
         }).join('')+'</div>').join('')
     openModal('cart','Carrinho ('+count()+')',sections+totals+`<div class="gap cart-actions">${btn('checkout','Revisar pedido <b>'+money(total)+'</b>','primary')}${btn('close','Adicionar mais itens','link center')}</div>`,keep)
 }
 
-let pixRun=null
-function stopPix(){
-    if(!pixRun)return
-    clearTimeout(pixRun.timeout)
-    clearInterval(pixRun.tick)
-    pixRun=null
+let paymentRun=null
+function stopPayment(){
+    if(!paymentRun)return
+    clearTimeout(paymentRun.timeout)
+    clearInterval(paymentRun.tick)
+    paymentRun=null
 }
 function beginPix(){
-    if(!count()||pixRun||modal!=='checkout')return
+    if(!count()||paymentRun||modal!=='checkout')return
     const qr=qrcode(0,'M')
     qr.addData('PEDIU DEMO - SEM VALOR DE PAGAMENTO - '+asHex(crypto.getRandomValues(new Uint8Array(10))))
     qr.make()
     openModal('pix','Pix simulado',`<div class="pix">
-        <div class="status-pill">${icon('clock-3')}Aguardando pagamento</div>
+        <div class="status-pill">${icon('pix')}Aguardando pagamento</div>
         <strong>${money(summary().total)}</strong>
         <div class="qr-frame">${qr.createSvgTag({cellSize:5,scalable:true,title:'QR Code fictício, sem valor de pagamento'})}</div>
         <p>Confirmação automática em <b id="seconds">5 s</b></p>
         <div class="progress"><div></div></div>
         <small>QR Code de demonstração. Você não precisa escanear nem transferir dinheiro.</small>
-        ${btn('cancelPix','Cancelar e voltar','secondary')}
+        ${btn('cancelPay','Cancelar e voltar','secondary')}
     </div>`)
     const duration=5000
     const run={end:performance.now()+duration}
-    pixRun=run
+    paymentRun=run
     run.tick=setInterval(()=>{
-        if(pixRun!==run)return
+        if(paymentRun!==run)return
         $('seconds').textContent=Math.max(1,Math.ceil((run.end-performance.now())/1000))+' s'
     },100)
     run.timeout=setTimeout(()=>{
-        if(pixRun!==run||modal!=='pix')return
-        stopPix()
+        if(paymentRun!==run||modal!=='pix')return
+        stopPayment()
         submitOrder('Pix')
     },duration)
 }
-function paymentSuccess(order){
-    openModal('done','Pedido #'+order.id,`<div class="pix paid">
-    <div class="success-icon">${icon('check')}</div>
-    <h2>Pagamento aprovado!</h2>
-    <p>Pix simulado de <b>${money(order.total)}</b></p>
-    <small>O pedido foi salvo no histórico. Nenhum valor foi transferido.</small>
-    ${btn('close','Ver meus pedidos','primary')}</div>`)
-}
-
-
 function checkout(){
     const {totals,total}=summary()
-    openModal('checkout','Revisar pedido',`<form class="gap">
-    <div class="between"><h3>Entrega</h3>${btn('editDelivery','Editar','link')}</div>
-    <p class="wrap">${safe(data.address)}</p>
-    <label class="field">Pagamento simulado<select id="pay" name="pay">${['Pix','Cartão na entrega','Dinheiro'].map(t=>`<option ${t===draft?'selected':''}>${t}</option>`).join('')}</select></label>
-    <div class="muted">${data.cart.map(l=>`<p>${l.qty} × ${menu[l.id].name}</p>`).join('')}</div>
-    ${totals}<small>Simulação local, sem cobrança ou entrega real.</small>
+    openModal('checkout','Revisar pedido',`<form class="gap review-form">
+    <div class="row checkout-address">${icon('map-pin')}<div class="grow"><small>Entregar em</small><p class="wrap">${safe(data.address)}</p></div>${btn('editDelivery','Editar','link')}</div>
+    ${payOptions()}
+    <details class="cart-preview"><summary>Itens do pedido (${count()})</summary>${data.cart.map(l=>`<p>${l.qty} × ${menu[l.id].name}</p>`).join('')}</details>
+    ${totals}<small class="demo-label">Simulação sem cobrança ou entrega real.</small>
     <div class="gap cart-actions"><button class="primary">Confirmar pedido <b>${money(total)}</b></button>${btn('cart','Voltar ao carrinho','link center')}</div></form>`)
+    showPayHelp()
 }
-function submitOrder(pay){
+function submitOrder(pay,cash=0){
     if(!count())return
-    const order={id:(data.orders[0]?.id||1000)+1,date:new Date().toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}),pay,address:data.address,lines:data.cart,total:summary().total}
+    const {subtotal,fees,off,total}=summary()
+    const order={id:(data.orders[0]?.id||1000)+1,startedAt:Date.now(),date:new Date().toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'}),pay,address:data.address,lines:data.cart,total,cash,receipt:{subtotal,fees,off}}
     data.orders.unshift(order)
     data.cart=[]
-    draft=''
+    draft=cashDraft=''
     save()
     closeModal()
-    go('orders',{},true)
-    if(pay==='Pix')return paymentSuccess(order)
-    openModal('done','Pedido #'+order.id,empty('check-circle-2','Pedido simulado!','Total de '+money(order.total)+'. Nenhuma cobrança ou entrega foi gerada.','close','Ver meus pedidos'))
+    tab='orders'
+    stack=[{page:'orders',y:0}]
+    view={page:'track',id:order.id}
+    render()
 }
-
+sheet.addEventListener('change',e=>{
+    if(e.target.name==='extra'&&modal==='detail'){
+        pending.extras=Array.from(sheet.querySelectorAll('[name="extra"]:checked')).reduce((mask,el)=>mask|(1<<Number(el.value)),0)
+        $('detailActions').innerHTML=detailActions()
+    }
+    if(e.target.name==='pay'){
+        draft=selectedPay()
+        showPayHelp()
+    }
+})
+sheet.addEventListener('input',e=>{if(e.target.name==='cash'){
+    cashDraft=e.target.value
+    $('cashError').textContent=''
+}})
 
 function applyFilters(changes){
     closeModal()
@@ -711,8 +826,7 @@ sheet.addEventListener('submit',e=>{
     if(modal==='filters'){
         applyFilters({free:form.has('free'),fast:form.has('fast'),limit:Number(form.get('limit')),sort:form.get('sort')})
     }else if(modal==='checkout'){
-        if(form.get('pay')==='Pix')beginPix()
-        else submitOrder(form.get('pay'))
+        beginPayment(form.get('pay'))
     }
     else if(modal==='name'||modal==='address'){
         const value=form.get('value').trim()
@@ -726,9 +840,9 @@ sheet.addEventListener('submit',e=>{
     }
 })
 function dismiss(){
-    if(modal==='pix'){
-        stopPix()
-        draft='Pix'
+    if(modal==='pix'||modal==='paying'){
+        if(modal==='pix')draft='Pix'
+        stopPayment()
         checkout()
         return
     }
@@ -756,7 +870,7 @@ document.addEventListener('click',e=>{
         case 'login':authPage();break
         case 'guest':enter(guestKey);break
         case 'logout':leave();break
-        case 'cancelPix':dismiss();break
+        case 'cancelPay':dismiss();break
         case 'back':back();break
         case 'close':dismiss();break
         case 'tab':
@@ -764,9 +878,9 @@ document.addEventListener('click',e=>{
             if(view.page===arg&&main.scrollTop>0)main.scrollTo({top:0,behavior:scrollBehavior()})
             else go(arg,{},true)
             break
-        case 'cart':draft='';cartPage();break
+        case 'cart':draft=cashDraft='';cartPage();break
         case 'address':case 'name':edit(act);break
-        case 'editDelivery':draft=$('pay').value;edit('address');break
+        case 'editDelivery':draft=selectedPay();edit('address');break
         case 'checkout':checkout();break
         case 'slide':selectOffer(id);break
         case 'jump':backToSearch();break
@@ -782,7 +896,7 @@ document.addEventListener('click',e=>{
             break
         case 'detail':details(id);break
         case 'add':addLines([{id,qty:1,note:''}]);break
-        case 'remove':changeQty(data.cart.findIndex(line=>line.id===id&&!line.note),-1);break
+        case 'remove':changeQty(data.cart.findIndex(line=>line.id===id&&!line.note&&!line.extras),-1);break
         case 'confirmAdd':addLines([{...pending,note:$('note').value.trim()}]);break
         case 'like':{
             const found=data.favorites.indexOf(id)
@@ -802,6 +916,21 @@ document.addEventListener('click',e=>{
                 changeQty(id,delta)
                 cartPage(true)
             }
+            break
+        }
+        case 'categories':showCategories();break
+        case 'track':go('track',{id});break
+        case 'replay':
+            view.replayAt=Date.now()
+            refreshDelivery(true)
+            main.scrollTop=0
+            break
+        case 'rate':{
+            const order=data.orders.find(o=>o.id===view.id)
+            if(!order||deliveryStage(order).active)break
+            order.stars=id
+            save()
+            $('postDelivery').innerHTML=ratingBlock(order)
             break
         }
         case 'repeat':if(addLines(data.orders[id].lines))cartPage();break
